@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akun Pengguna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Akun Pengguna</h1>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="bagian-tamu" hidden>
+      <div class="grid">
+        <form id="form-daftar" class="card" novalidate>
+          <h2>Daftar</h2>
+
+          <div class="field">
+            <label for="daftar-username">Username</label>
+            <input type="text" id="daftar-username" autocomplete="username" placeholder="3-30 huruf, angka, _" required>
+            <p class="galat" id="galat-daftar-username"></p>
+          </div>
+
+          <div class="field">
+            <label for="daftar-password">Password</label>
+            <div class="password-wrapper">
+              <input type="password" id="daftar-password" autocomplete="new-password" placeholder="Minimal 8 karakter" required>
+              <button type="button" class="btn-toggle" data-target="daftar-password">Lihat</button>
+            </div>
+            <p class="kekuatan" id="kekuatan-password"></p>
+            <p class="galat" id="galat-daftar-password"></p>
+          </div>
+
+          <div class="field">
+            <label for="daftar-ulangi-password">Ulangi Password</label>
+            <div class="password-wrapper">
+              <input type="password" id="daftar-ulangi-password" autocomplete="new-password" placeholder="Ketik ulang password" required>
+              <button type="button" class="btn-toggle" data-target="daftar-ulangi-password">Lihat</button>
+            </div>
+            <p class="galat" id="galat-daftar-ulangi"></p>
+          </div>
+
+          <button type="submit" class="btn-primary">Daftar</button>
+        </form>
+
+        <form id="form-masuk" class="card" novalidate>
+          <h2>Masuk</h2>
+
+          <div class="field">
+            <label for="masuk-username">Username</label>
+            <input type="text" id="masuk-username" autocomplete="username" placeholder="Masukkan username" required>
+          </div>
+
+          <div class="field">
+            <label for="masuk-password">Password</label>
+            <div class="password-wrapper">
+              <input type="password" id="masuk-password" autocomplete="current-password" placeholder="Masukkan password" required>
+              <button type="button" class="btn-toggle" data-target="masuk-password">Lihat</button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary">Masuk</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="bagian-masuk" class="card" hidden>
+      <div class="profil-header">
+        <p class="salam">Masuk sebagai <strong id="nama-pengguna"></strong>.</p>
+        <button type="button" id="btn-keluar" class="btn-danger">Keluar</button>
+      </div>
+
+      <hr class="divider">
+
+      <form id="form-ganti-password" novalidate>
+        <h3>Ganti Password</h3>
+
+        <div class="field">
+          <label for="password-lama">Password Lama</label>
+          <div class="password-wrapper">
+            <input type="password" id="password-lama" autocomplete="current-password" required>
+            <button type="button" class="btn-toggle" data-target="password-lama">Lihat</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="password-baru">Password Baru</label>
+          <div class="password-wrapper">
+            <input type="password" id="password-baru" autocomplete="new-password" placeholder="8 sampai 72 karakter" required>
+            <button type="button" class="btn-toggle" data-target="password-baru">Lihat</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-secondary">Perbarui Password</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Dependensi Node.js (jangan di-commit ke GitHub)
+node_modules/
+
+# File konfigurasi rahasia lokal
+.env
+*.env.local
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

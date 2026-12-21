@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Data Mahasiswa</h1>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section class="card">
+      <form id="form-mhs" novalidate>
+        <h2 id="judul-form">Tambah Mahasiswa</h2>
+
+        <div class="field">
+          <label for="nim">NIM</label>
+          <input type="text" id="nim" placeholder="Contoh: 2303001" required>
+          <p class="galat" id="galat-nim"></p>
+        </div>
+
+        <div class="field">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+          <p class="galat" id="galat-nama"></p>
+        </div>
+
+        <div class="field">
+          <label for="prodi">Prodi (opsional, default: Sains Data)</label>
+          <input type="text" id="prodi" placeholder="Contoh: Sains Data">
+          <p class="galat" id="galat-prodi"></p>
+        </div>
+
+        <div class="actions">
+          <button type="submit" id="btn-simpan" class="btn-primary">Simpan</button>
+          <button type="button" id="btn-batal" class="btn-secondary" hidden>Batal</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <p id="jumlah-data" class="jumlah-data">Total data: 0 mahasiswa</p>
+        <div class="filter-group">
+          <label for="filter-prodi">Filter Prodi:</label>
+          <select id="filter-prodi">
+            <option value="">Semua Prodi</option>
+            <option value="Sains Data">Sains Data</option>
+            <option value="Informatika">Informatika</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>NIM</th>
+              <th>Nama</th>
+              <th>Prodi</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="isi-tabel"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

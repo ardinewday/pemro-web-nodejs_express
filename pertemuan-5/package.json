@@ -1,0 +1,13 @@
+{
+  "name": "praktikum-5-api-mahasiswa",
+  "version": "1.0.0",
+  "description": "Pertemuan 5: REST API Mahasiswa dasar dengan Express (in-memory)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

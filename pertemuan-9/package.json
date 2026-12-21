@@ -1,0 +1,17 @@
+{
+  "name": "praktikum-9-register-login-session",
+  "version": "1.0.0",
+  "description": "Pertemuan 9: Autentikasi Register, Login, Password Hash (bcryptjs) dan Session",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.12.0"
+  }
+}

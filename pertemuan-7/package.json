@@ -1,0 +1,15 @@
+{
+  "name": "praktikum-7-fetch-validasi",
+  "version": "1.0.0",
+  "description": "Pertemuan 7: Front-End memanggil API dengan fetch dan validasi sisi server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mysql2": "^3.12.0"
+  }
+}
